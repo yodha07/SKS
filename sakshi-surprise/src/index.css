@@ -1,0 +1,223 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background: #fff8f5;
+  color: #513b3d;
+}
+
+.app {
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  overflow: hidden;
+  position: relative;
+  background:
+    radial-gradient(ellipse at 15% 15%, #fbe5e7 0%, transparent 45%),
+    radial-gradient(ellipse at 85% 85%, #f5e6dc 0%, transparent 45%),
+    #fff8f5;
+}
+
+.content {
+  width: 100%;
+  max-width: 520px;
+  text-align: center;
+  padding: 45px 25px;
+  position: relative;
+  z-index: 1;
+}
+
+.heart-icon {
+  width: 58px;
+  height: 58px;
+  border: 1px solid #e9c9c7;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  margin: 0 auto 35px;
+  color: #c77e85;
+}
+
+.eyebrow {
+  font-size: 10px;
+  letter-spacing: 3px;
+  color: #b47c7c;
+  font-weight: 600;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: clamp(42px, 9vw, 65px);
+  font-weight: 400;
+  margin: 24px 0;
+  color: #604447;
+}
+
+p {
+  font-size: 15px;
+  line-height: 1.9;
+  color: #896f70;
+  max-width: 390px;
+  margin: 0 auto 35px;
+}
+
+button {
+  border: none;
+  border-radius: 40px;
+  background: #bd8187;
+  color: white;
+  padding: 16px 24px;
+  font: inherit;
+  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  cursor: pointer;
+  transition: background 0.3s, transform 0.3s;
+}
+
+button:hover {
+  background: #a96971;
+  transform: translateY(-2px);
+}
+
+.progress {
+  display: flex;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 55px;
+}
+
+.progress span {
+  height: 5px;
+  width: 5px;
+  border-radius: 10px;
+  background: #e8d2cf;
+  transition: all 0.3s;
+}
+
+.progress span.active {
+  width: 23px;
+  background: #bd8187;
+}
+
+.decoration {
+  position: absolute;
+  color: #e8c4c2;
+  opacity: 0.55;
+  font-size: 90px;
+}
+
+.decoration-one {
+  top: 10%;
+  left: 8%;
+}
+
+.decoration-two {
+  bottom: 10%;
+  right: 8%;
+}
+
+footer {
+  position: absolute;
+  bottom: 22px;
+  font-size: 9px;
+  letter-spacing: 2px;
+  color: #b99b98;
+}
+
+.character img {
+  width: 180px;
+  height: 180px;
+  object-fit: contain;
+}
+
+.floating-hearts {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.floating-heart {
+  position: absolute;
+  bottom: -40px;
+  color: #e9a4aa;
+  opacity: 0;
+  animation-name: floatUp;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+}
+
+.shake img{
+  animation: shake 2s infinite;
+}
+
+@keyframes shake{
+  0%{
+    transorm: scale(1);
+  }
+
+  100%{
+    transform: scale(1.2);
+  }
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translate(0, 0) rotate(0deg);
+    opacity: 0;
+  }
+
+  10% {
+    opacity: 0.55;
+  }
+
+  50% {
+    transform: translate(25px, -50vh) rotate(20deg);
+  }
+
+  100% {
+    transform: translate(-20px, -110vh) rotate(35deg);
+    opacity: 0;
+  }
+}
+
+.answer-section {
+  margin-top: 30px;
+  min-height: 65px;
+}
+
+.answer-buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 25px;
+  position: relative;
+}
+
+.yes-button {
+  background: #bd8187;
+}
+
+.no-button {
+  background: #aaa;
+}
+
+.answer-section h2 {
+  font-family: 'Playfair Display', serif;
+  font-weight: 400;
+  color: #bd8187;
+}
