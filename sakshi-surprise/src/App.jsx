@@ -11,7 +11,7 @@ const pages = [
     message:
       "I have something to say.✨",
     button: "I hope you hear me out",
-    image: "src/assets/teddy.png",
+    image: "/images/teddy.png",
     imageAlt: "Teddy bear",
     animation:"shake"
   },
@@ -20,7 +20,7 @@ const pages = [
     message:
       "I never wanted to be the reason you felt this way.🥺🤍",
     button: "There's something else",
-    image: "src/assets/milkandmocha.gif",
+    image: "/images/milkandmocha.gif",
     imageAlt: "Milk and Mocha crying"
   },
   {
@@ -28,7 +28,7 @@ const pages = [
     message:
       "I want to do better not just say sorry, and the best way I know how is to show you through my actions.",
     button: "I want to show you",
-    image: "src/assets/peach.gif",
+    image: "/images/peach.gif",
     imageAlt: "Peach"
   },
   {
@@ -36,7 +36,7 @@ const pages = [
     message:
       "I want to make it up to you....💞💖",
     button: "So that's why I wanted to say this",
-    image: "src/assets/fingers.gif",
+    image: "/images/fingers.gif",
     imageAlt: "Touching fingers"
   },
   {
@@ -44,29 +44,30 @@ const pages = [
     message:
       "I let my ego and anger take the best of me, when my heart wanted peace, you revealed the best in me and you don't deserve what I did. I want to be the best for you, and I want to make you happy by being the best version of myself. I want to be the reason you smile and laugh, and I want to be the reason you feel loved and cherished.",
     button: "Read again",
-    image: "src/assets/cats.gif",
+    image: "/images/cats.gif",
     imageAlt: "Cats hugging"
   },
   {
     title: "Can you forgive me???.",
+    image: "/images/forgive.gif",
     message: "I'd really like a fresh start, if that's something you want too. ❤️"
   },
   {
   title: "A little collection of us ❤️",
   message: "Some moments, some memories, and a person who means a lot to me. I hope we make many more.",
   images: [
-    { src: "src/assets/photo1.jpeg", alt: "Memory 1", tilt: "-6deg" },
-    { src: "src/assets/photo2.jpeg", alt: "Memory 2", tilt: "4deg" },
-    { src: "src/assets/photo3.jpeg", alt: "Memory 3", tilt: "-3deg" },
-    { src: "src/assets/photo4.jpeg", alt: "Memory 4", tilt: "7deg" },
-    { src: "src/assets/photo5.jpeg", alt: "Memory 5", tilt: "-5deg" },
+    { src: "/images/photo1.jpeg", alt: "Memory 1", tilt: "-6deg" },
+    { src: "/images/photo2.jpeg", alt: "Memory 2", tilt: "4deg" },
+    { src: "/images/photo3.jpeg", alt: "Memory 3", tilt: "-3deg" },
+    { src: "/images/photo4.jpeg", alt: "Memory 4", tilt: "7deg" },
+    { src: "/images/photo5.jpeg", alt: "Memory 5", tilt: "-5deg" },
   ],
   button: "We good now",
 },
   {
-    title: "Thank you for reading this.",
+    title: "Thank you for EVERYTHING.",
     message: "You mean Everything to me💖😍.",
-    image: "src/assets/hugging.gif"
+    image: "/images/hugging.gif"
   }
 ];
 
@@ -155,7 +156,7 @@ export default function App() {
               }}
               onClick={moveNoButton}
             >
-            No 🙃
+            {noAttempts >= 3 ? "Really🥲😥" : "No 🙃"}
             </motion.button>
           </div>
         </>
