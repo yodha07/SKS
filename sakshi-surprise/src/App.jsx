@@ -42,7 +42,7 @@ const pages = [
   {
     title: "Hey Piku or my fav Saku❤️",
     message:
-      "I let my ego and anger take the best of me, when my heart wanted peace, you revealed the best in me and you don't deserve what I did. I want to be the best for you, and I want to make you happy by being the best version of myself. I want to be the reason you smile and laugh, and I want to be the reason you feel loved and cherished.",
+      "I let my ego and anger take the best of me, when my heart wanted peace, you revealed the best in me and you don't deserve what I did. I want to be the best for you, and I want to make you happy by being the best version of myself. I want to be the reason you smile and laugh, and I want to be the reason you feel loved and cherished, from the bottom of my heart I love you 😚💖.",
     button: "Read again",
     image: "/images/cats.gif",
     imageAlt: "Cats hugging"
