@@ -84,6 +84,9 @@ export default function App() {
     { x: 100, y: -50 },
     { x: -100, y: 60 },
     { x: 80, y: 70 },
+    { x: 100, y: -50 },
+    { x: -100, y: 60 },
+    { x: 80, y: 70 }
   ];
 
   setNoPosition(positions[noAttempts]);
