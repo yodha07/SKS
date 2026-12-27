@@ -78,15 +78,12 @@ export default function App() {
   const [noPosition, setNoPosition] = useState({ x: 0, y: 0 });
 
   const moveNoButton = () => {
-  if (noAttempts >= 3) return;
+  if (noAttempts >= 6) return;
 
   const positions = [
     { x: 100, y: -50 },
     { x: -100, y: 60 },
     { x: 80, y: 70 },
-    { x: 100, y: -50 },
-    { x: -100, y: 60 },
-    { x: 80, y: 70 }
   ];
 
   setNoPosition(positions[noAttempts]);
