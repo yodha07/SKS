@@ -62,7 +62,7 @@ const pages = [
     { src: "/images/photo4.jpeg", alt: "Memory 4", tilt: "7deg" },
     { src: "/images/photo5.jpeg", alt: "Memory 5", tilt: "-5deg" },
   ],
-  button: "We good now",
+  button: "Love isn't about never messing up, but always coming back to you💖",
 },
   {
     title: "Thank you for EVERYTHING.",
